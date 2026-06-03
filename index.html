@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test-1</title>
+  <link rel="stylesheet" href="style.css">
+  <style>* {
+  margin: 0;
+  padding: 0;
+
+}
+body{
+  background-color: rgb(228, 221, 212);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  position: relative;
+  width: 100vw;
+  min-height: 100vh;
+  overflow-x:hidden ;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  overflow-y: auto;
+}
+main{
+  height: 100vh;
+  width: 100%;
+  padding: 17px;
+}
+
+.LMS h1{
+  text-align: center;
+  font-size: 100px;
+}
+.LMS p{
+  text-align: center;
+  font-size: large;
+}
+header{
+  
+  padding: 10px;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  height: 15%;
+}
+footer{
+  
+  padding: 10px;
+  display: flex;
+  width: 100%;
+  flex-direction:column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background-color: rgb(239, 222, 199);
+  
+}
+.left-nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+
+}
+.logo img{
+  height: 90px;
+}
+.links{
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+}
+.links a{
+  text-decoration: none;
+  color: black;
+}
+.right-nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+.foot{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  padding: 10px;
+}
+.about-us, .quick-links, .contact-us{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+
+}
+.popular-courses{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+.popular-courses a{
+  text-align: center;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+.popular-courses span{
+  text-align: center;
+  font-weight: bolder;
+  font-size: large;
+}
+@media (max-width: 768px) {
+  .links,.about-us,.contact-us{
+    display: none;
+  }
+
+}
+
+
+</style>
+</head>
+<body>
+  <header>
+    
+      <div class="left-nav"><div class="logo"><img src="images/logo.png" alt=""></div>
+      <div class="links">
+        <a href="#">Home</a>
+        <a href="#">Courses</a>
+        <a href="#">Pages</a>
+        <a href="#">Blog</a>
+        <a href="#">Gallery</a>
+        <a href="#">Shop</a>
+        <a href="#">Contact</a>
+        <a href="#"></a>
+        <a href="#"></a>
+      </div></div>
+      <div class="right-nav">
+        <div class="login"><span>Login</span></div>
+        <div class="register"><span>Register</span></div>
+        <div class="cart">cart</div>
+      </div>
+
+
+      
+   
+  </header>
+  <main>
+    <div class="LMS">
+      <h1>LMS</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis animi, laudantium natus earum fuga libero enim quae quo assumenda. Fugiat, perspiciatis, ipsum a laudantium magni cupiditate, nesciunt delectus quo iste in assumenda libero tenetur consequuntur. Sequi quam autem culpa dolorum quasi! Omnis similique at, laboriosam harum nobis esse minus ad. Eos aliquid doloribus perspiciatis nulla optio, sed ad vel laudantium provident adipisci! Eum similique ab error ad rerum sed iste corrupti laudantium eveniet inventore reiciendis unde eos, modi exercitationem quos nam eius praesentium ex ut voluptates. Corrupti eveniet suscipit incidunt. Debitis dicta aut repellat doloribus dolores corrupti. Unde dignissimos beatae, tempore fugit autem corrupti? Ullam, tempore amet voluptatibus cum assumenda inventore aliquid dolore aperiam perferendis? Ducimus aut, earum, neque possimus ratione cumque sit culpa incidunt voluptatem, autem ad modi architecto atque recusandae distinctio unde quidem necessitatibus minus. Quas maiores magni sunt doloremque reiciendis accusamus dicta placeat ad illo, facere velit, modi culpa officia, nesciunt exercitationem ratione perspiciatis eius obcaecati. Recusandae ullam nam fugit itaque iste repellat perferendis, molestias quis eaque officia ipsam nulla reiciendis necessitatibus corrupti, illo eveniet quam eos, consequuntur soluta ut praesentium. Mollitia explicabo fugit quidem, dignissimos rerum nesciunt a voluptatibus commodi nisi itaque odit consectetur quaaspernatur! Sunt, libero?</p>
+    </div>
+  </main>
+  <footer>
+    <div class="logo-bottom"><img src="images/logo.png"></div>
+    <div class="foot">
+      <div class="about-us">
+        <h2>About Us</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea eos accusamus omnis iure dolorem ducimus nisi quisquam corrupti sint modi.</p>
+        <button>Start Learning Now</button>
+      </div>
+      <div class="popular-courses">
+        <span>Popular Courses</span>
+        <a href="#">Power Electronics</a>
+        <a href="#">Introduction to calculus</a>
+        <a href="#">Basic policies and laws</a>
+      </div>
+      <div class="quick-links">
+        <span>All Course</span>
+        <span>Summer Sessions</span>
+        <span>Profestional Courses</span>
+        <span>Privacy Policy</span>
+        <span>Terms Of Use</span>
+      </div>
+      <div class="contact-us">
+        <span>The Design Themes Inc. Mary Jane St, Sydney 2233 Australi</span>
+        <span>+11 1234567</span>
+        <span>+11 1248754</span>
+        <span>omdhakal1019@gmail.com</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
